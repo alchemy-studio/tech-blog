@@ -21,14 +21,14 @@ async function seed() {
     const admin = await User.create({
       username: '管理员',
       email: 'admin@example.com',
-      password: 'password123',
+      password: '*',
       role: 'editor',
     });
 
     const user1 = await User.create({
       username: '开发者小王',
       email: 'user1@example.com',
-      password: 'password123',
+      password: '*',
       role: 'user',
     });
 
